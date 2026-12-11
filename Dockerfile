@@ -3,7 +3,7 @@
 # FrankenPHP (Caddy + PHP) in classic mode, see docs/DECISIONS.md D9.
 # Base images pinned by digest (D90): a new digest forces the server to pull
 # the image again; Dependabot bumps it on every upstream rebuild.
-FROM dunglas/frankenphp:1-php8.4@sha256:0de5a32944f72c13b45d183e8e6c53546b8172cec21cc8599e24b12e0661506d AS base
+FROM dunglas/frankenphp:1-php8.4@sha256:0cc79768c49b8e9a7696cdc7acce50357bb9f8b97bf75bdeedebf9b740b2a39a AS base
 
 # exif and gd: avatars given in the back office are turned, cropped and scaled (D84).
 RUN install-php-extensions \
